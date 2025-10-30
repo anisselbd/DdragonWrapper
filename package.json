@@ -1,0 +1,13 @@
+{
+  "name": "ddragon-wrapper",
+  "version": "1.0.0",
+  "description": "API wrapper simplifié pour League of Legends Data Dragon",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Anisselbd",
+  "license": "MIT",
+  "type": "commonjs",
+  "keywords": ["leagueoflegends", "api", "riot", "ddragon", "wrapper"]
+}
