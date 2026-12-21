@@ -1,13 +1,38 @@
 {
   "name": "ddragon-wrapper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "API wrapper simplifié pour League of Legends Data Dragon",
   "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anisselbd/DdragonWrapper.git"
+  },
+  "homepage": "https://github.com/anisselbd/DdragonWrapper#readme",
+  "bugs": {
+    "url": "https://github.com/anisselbd/DdragonWrapper/issues"
   },
   "author": "Anisselbd",
   "license": "MIT",
   "type": "commonjs",
-  "keywords": ["leagueoflegends", "api", "riot", "ddragon", "wrapper"]
+  "keywords": [
+    "leagueoflegends",
+    "league-of-legends",
+    "lol",
+    "api",
+    "riot",
+    "ddragon",
+    "data-dragon",
+    "wrapper"
+  ]
 }
